@@ -159,7 +159,7 @@ class DataService {
 DataService.STATS_DATA = {
   "meta": {
     "lastUpdated": "2026-11-29",
-    "lastUpdatedTime": "03:42",
+    "lastUpdatedTime": "23:03",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -391,12 +391,12 @@ DataService.STATS_DATA = {
       "golesEnContra": 5558
     },
     "barcelona": {
-      "partidosJugados": 4810,
-      "ganados": 2705,
+      "partidosJugados": 4811,
+      "ganados": 2706,
       "empatados": 890,
       "perdidos": 1215,
-      "golesAFavor": 9239,
-      "golesEnContra": 5413
+      "golesAFavor": 9244,
+      "golesEnContra": 5414
     }
   },
   "elClasico": {
@@ -846,12 +846,12 @@ DataService.STATS_DATA = {
       "resultado": "derrota"
     },
     "barcelona": {
-      "rival": "Sabah FK",
+      "rival": "Deportivo",
       "golesLocal": 1,
-      "golesVisitante": 4,
+      "golesVisitante": 5,
       "esLocal": false,
-      "competicion": "Champions League",
-      "fecha": "2026-11-25",
+      "competicion": "La Liga",
+      "fecha": "2026-11-29",
       "resultado": "victoria"
     }
   },
@@ -897,12 +897,12 @@ DataService.STATS_DATA = {
         "golesEnContra": 21
       },
       "barcelona": {
-        "partidosJugados": 18,
-        "ganados": 16,
+        "partidosJugados": 19,
+        "ganados": 17,
         "empatados": 0,
         "perdidos": 2,
-        "golesAFavor": 69,
-        "golesEnContra": 22
+        "golesAFavor": 74,
+        "golesEnContra": 23
       }
     },
     "elClasico": {
@@ -1011,14 +1011,14 @@ DataService.STATS_DATA = {
         "barcelona": [
           {
             "nombre": "Raphinha",
-            "goles": 19,
-            "partidos": 16,
+            "goles": 22,
+            "partidos": 17,
             "periodo": "2026-27"
           },
           {
             "nombre": "Lamine Yamal",
-            "goles": 13,
-            "partidos": 17,
+            "goles": 14,
+            "partidos": 18,
             "periodo": "2026-27"
           },
           {
@@ -1030,13 +1030,13 @@ DataService.STATS_DATA = {
           {
             "nombre": "Gabriel Jesus",
             "goles": 5,
-            "partidos": 15,
+            "partidos": 16,
             "periodo": "2026-27"
           },
           {
             "nombre": "Karim Adeyemi",
             "goles": 5,
-            "partidos": 18,
+            "partidos": 19,
             "periodo": "2026-27"
           }
         ]
@@ -1077,8 +1077,8 @@ DataService.STATS_DATA = {
         "barcelona": [
           {
             "nombre": "Lamine Yamal",
-            "asistencias": 13,
-            "partidos": 17,
+            "asistencias": 15,
+            "partidos": 18,
             "periodo": "2026-27"
           },
           {
@@ -1089,20 +1089,20 @@ DataService.STATS_DATA = {
           },
           {
             "nombre": "Anthony Gordon",
-            "asistencias": 4,
-            "partidos": 18,
+            "asistencias": 5,
+            "partidos": 19,
             "periodo": "2026-27"
           },
           {
             "nombre": "Pedri",
-            "asistencias": 3,
-            "partidos": 13,
+            "asistencias": 4,
+            "partidos": 14,
             "periodo": "2026-27"
           },
           {
-            "nombre": "Raphinha",
-            "asistencias": 2,
-            "partidos": 16,
+            "nombre": "Dani Olmo",
+            "asistencias": 3,
+            "partidos": 11,
             "periodo": "2026-27"
           }
         ]
@@ -1138,14 +1138,14 @@ DataService.STATS_DATA = {
       },
       "barcelona": {
         "position": 1,
-        "playedGames": 13,
-        "won": 12,
+        "playedGames": 14,
+        "won": 13,
         "draw": 0,
         "lost": 1,
-        "points": 36,
-        "goalsFor": 51,
-        "goalsAgainst": 15,
-        "goalDifference": 36
+        "points": 39,
+        "goalsFor": 56,
+        "goalsAgainst": 16,
+        "goalDifference": 40
       }
     }
   },
@@ -1238,10 +1238,10 @@ DataService.STATS_DATA = {
       "esLocal": false
     },
     "barcelona": {
-      "rival": "Deportivo",
-      "fecha": "29 de noviembre de 2026",
+      "rival": "Atleti",
+      "fecha": "2 de diciembre de 2026",
       "competicion": "La Liga",
-      "esLocal": false
+      "esLocal": true
     }
   },
   "proximoClasico": null
