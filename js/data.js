@@ -159,7 +159,7 @@ class DataService {
 DataService.STATS_DATA = {
   "meta": {
     "lastUpdated": "2026-12-02",
-    "lastUpdatedTime": "13:58",
+    "lastUpdatedTime": "18:04",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -980,7 +980,7 @@ DataService.STATS_DATA = {
           {
             "nombre": "Kylian Mbappé",
             "goles": 20,
-            "partidos": 19,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
@@ -992,19 +992,19 @@ DataService.STATS_DATA = {
           {
             "nombre": "Carlos Espí",
             "goles": 3,
-            "partidos": 14,
+            "partidos": 15,
             "periodo": "2026-27"
           },
           {
             "nombre": "Arda Guler",
             "goles": 3,
-            "partidos": 14,
+            "partidos": 15,
             "periodo": "2026-27"
           },
           {
             "nombre": "Yan Diomandé",
             "goles": 3,
-            "partidos": 14,
+            "partidos": 15,
             "periodo": "2026-27"
           }
         ],
@@ -1046,7 +1046,7 @@ DataService.STATS_DATA = {
           {
             "nombre": "Kylian Mbappé",
             "asistencias": 5,
-            "partidos": 19,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
@@ -1058,19 +1058,19 @@ DataService.STATS_DATA = {
           {
             "nombre": "Arda Guler",
             "asistencias": 4,
-            "partidos": 14,
+            "partidos": 15,
             "periodo": "2026-27"
           },
           {
             "nombre": "Vinicius Junior",
             "asistencias": 3,
-            "partidos": 10,
+            "partidos": 11,
             "periodo": "2026-27"
           },
           {
             "nombre": "Yan Diomandé",
             "asistencias": 2,
-            "partidos": 14,
+            "partidos": 15,
             "periodo": "2026-27"
           }
         ],
