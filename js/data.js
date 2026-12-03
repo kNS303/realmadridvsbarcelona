@@ -158,8 +158,8 @@ class DataService {
 // ====== DATOS ESTADÍSTICOS EMBEBIDOS ======
 DataService.STATS_DATA = {
   "meta": {
-    "lastUpdated": "2026-12-02",
-    "lastUpdatedTime": "18:04",
+    "lastUpdated": "2026-12-03",
+    "lastUpdatedTime": "18:05",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -383,20 +383,20 @@ DataService.STATS_DATA = {
   },
   "historialGeneral": {
     "realMadrid": {
-      "partidosJugados": 4881,
-      "ganados": 2732,
+      "partidosJugados": 4882,
+      "ganados": 2733,
       "empatados": 912,
       "perdidos": 1237,
-      "golesAFavor": 9323,
+      "golesAFavor": 9327,
       "golesEnContra": 5558
     },
     "barcelona": {
-      "partidosJugados": 4811,
-      "ganados": 2706,
+      "partidosJugados": 4812,
+      "ganados": 2707,
       "empatados": 890,
       "perdidos": 1215,
-      "golesAFavor": 9244,
-      "golesEnContra": 5414
+      "golesAFavor": 9246,
+      "golesEnContra": 5415
     }
   },
   "elClasico": {
@@ -837,21 +837,21 @@ DataService.STATS_DATA = {
   },
   "ultimoPartido": {
     "realMadrid": {
-      "rival": "Alavés",
-      "golesLocal": 1,
-      "golesVisitante": 2,
-      "esLocal": true,
-      "competicion": "La Liga",
-      "fecha": "2026-11-28",
-      "resultado": "derrota"
-    },
-    "barcelona": {
-      "rival": "Deportivo",
-      "golesLocal": 1,
-      "golesVisitante": 5,
+      "rival": "Real Sociedad",
+      "golesLocal": 0,
+      "golesVisitante": 4,
       "esLocal": false,
       "competicion": "La Liga",
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-02",
+      "resultado": "victoria"
+    },
+    "barcelona": {
+      "rival": "Atleti",
+      "golesLocal": 2,
+      "golesVisitante": 1,
+      "esLocal": true,
+      "competicion": "La Liga",
+      "fecha": "2026-12-02",
       "resultado": "victoria"
     }
   },
@@ -889,20 +889,20 @@ DataService.STATS_DATA = {
     },
     "historialGeneral": {
       "realMadrid": {
-        "partidosJugados": 19,
-        "ganados": 16,
+        "partidosJugados": 20,
+        "ganados": 17,
         "empatados": 0,
         "perdidos": 3,
-        "golesAFavor": 52,
+        "golesAFavor": 56,
         "golesEnContra": 21
       },
       "barcelona": {
-        "partidosJugados": 19,
-        "ganados": 17,
+        "partidosJugados": 20,
+        "ganados": 18,
         "empatados": 0,
         "perdidos": 2,
-        "golesAFavor": 74,
-        "golesEnContra": 23
+        "golesAFavor": 76,
+        "golesEnContra": 24
       }
     },
     "elClasico": {
@@ -990,13 +990,13 @@ DataService.STATS_DATA = {
             "periodo": "2026-27"
           },
           {
-            "nombre": "Carlos Espí",
-            "goles": 3,
+            "nombre": "Arda Guler",
+            "goles": 4,
             "partidos": 15,
             "periodo": "2026-27"
           },
           {
-            "nombre": "Arda Guler",
+            "nombre": "Carlos Espí",
             "goles": 3,
             "partidos": 15,
             "periodo": "2026-27"
@@ -1011,14 +1011,14 @@ DataService.STATS_DATA = {
         "barcelona": [
           {
             "nombre": "Raphinha",
-            "goles": 22,
-            "partidos": 17,
+            "goles": 23,
+            "partidos": 18,
             "periodo": "2026-27"
           },
           {
             "nombre": "Lamine Yamal",
-            "goles": 14,
-            "partidos": 18,
+            "goles": 15,
+            "partidos": 19,
             "periodo": "2026-27"
           },
           {
@@ -1030,19 +1030,25 @@ DataService.STATS_DATA = {
           {
             "nombre": "Gabriel Jesus",
             "goles": 5,
-            "partidos": 16,
+            "partidos": 17,
             "periodo": "2026-27"
           },
           {
             "nombre": "Karim Adeyemi",
             "goles": 5,
-            "partidos": 19,
+            "partidos": 20,
             "periodo": "2026-27"
           }
         ]
       },
       "asistentes": {
         "realMadrid": [
+          {
+            "nombre": "Arda Guler",
+            "asistencias": 6,
+            "partidos": 15,
+            "periodo": "2026-27"
+          },
           {
             "nombre": "Kylian Mbappé",
             "asistencias": 5,
@@ -1056,8 +1062,8 @@ DataService.STATS_DATA = {
             "periodo": "2026-27"
           },
           {
-            "nombre": "Arda Guler",
-            "asistencias": 4,
+            "nombre": "Yan Diomandé",
+            "asistencias": 3,
             "partidos": 15,
             "periodo": "2026-27"
           },
@@ -1066,19 +1072,13 @@ DataService.STATS_DATA = {
             "asistencias": 3,
             "partidos": 11,
             "periodo": "2026-27"
-          },
-          {
-            "nombre": "Yan Diomandé",
-            "asistencias": 2,
-            "partidos": 15,
-            "periodo": "2026-27"
           }
         ],
         "barcelona": [
           {
             "nombre": "Lamine Yamal",
             "asistencias": 15,
-            "partidos": 18,
+            "partidos": 19,
             "periodo": "2026-27"
           },
           {
@@ -1090,19 +1090,19 @@ DataService.STATS_DATA = {
           {
             "nombre": "Anthony Gordon",
             "asistencias": 5,
-            "partidos": 19,
+            "partidos": 20,
+            "periodo": "2026-27"
+          },
+          {
+            "nombre": "Dani Olmo",
+            "asistencias": 4,
+            "partidos": 12,
             "periodo": "2026-27"
           },
           {
             "nombre": "Pedri",
             "asistencias": 4,
-            "partidos": 14,
-            "periodo": "2026-27"
-          },
-          {
-            "nombre": "Dani Olmo",
-            "asistencias": 3,
-            "partidos": 11,
+            "partidos": 15,
             "periodo": "2026-27"
           }
         ]
@@ -1110,8 +1110,8 @@ DataService.STATS_DATA = {
     },
     "formaReciente": {
       "realMadrid": [
-        "D",
         "V",
+        "D",
         "V",
         "V",
         "V"
@@ -1126,26 +1126,26 @@ DataService.STATS_DATA = {
     },
     "standings": {
       "realMadrid": {
-        "position": 3,
-        "playedGames": 14,
-        "won": 11,
+        "position": 2,
+        "playedGames": 15,
+        "won": 12,
         "draw": 0,
         "lost": 3,
-        "points": 33,
-        "goalsFor": 34,
+        "points": 36,
+        "goalsFor": 38,
         "goalsAgainst": 13,
-        "goalDifference": 21
+        "goalDifference": 25
       },
       "barcelona": {
         "position": 1,
-        "playedGames": 14,
-        "won": 13,
+        "playedGames": 15,
+        "won": 14,
         "draw": 0,
         "lost": 1,
-        "points": 39,
-        "goalsFor": 56,
-        "goalsAgainst": 16,
-        "goalDifference": 40
+        "points": 42,
+        "goalsFor": 58,
+        "goalsAgainst": 17,
+        "goalDifference": 41
       }
     }
   },
@@ -1232,14 +1232,14 @@ DataService.STATS_DATA = {
   },
   "proximoPartido": {
     "realMadrid": {
-      "rival": "Real Sociedad",
-      "fecha": "2 de diciembre de 2026",
+      "rival": "Athletic",
+      "fecha": "6 de diciembre de 2026",
       "competicion": "La Liga",
       "esLocal": false
     },
     "barcelona": {
-      "rival": "Atleti",
-      "fecha": "2 de diciembre de 2026",
+      "rival": "Celta",
+      "fecha": "5 de diciembre de 2026",
       "competicion": "La Liga",
       "esLocal": true
     }
