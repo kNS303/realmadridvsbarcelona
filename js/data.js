@@ -159,7 +159,7 @@ class DataService {
 DataService.STATS_DATA = {
   "meta": {
     "lastUpdated": "2026-12-05",
-    "lastUpdatedTime": "04:10",
+    "lastUpdatedTime": "23:12",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -391,12 +391,12 @@ DataService.STATS_DATA = {
       "golesEnContra": 5558
     },
     "barcelona": {
-      "partidosJugados": 4812,
-      "ganados": 2707,
+      "partidosJugados": 4813,
+      "ganados": 2708,
       "empatados": 890,
       "perdidos": 1215,
-      "golesAFavor": 9246,
-      "golesEnContra": 5415
+      "golesAFavor": 9250,
+      "golesEnContra": 5416
     }
   },
   "elClasico": {
@@ -846,12 +846,12 @@ DataService.STATS_DATA = {
       "resultado": "victoria"
     },
     "barcelona": {
-      "rival": "Atleti",
-      "golesLocal": 2,
+      "rival": "Celta",
+      "golesLocal": 4,
       "golesVisitante": 1,
       "esLocal": true,
       "competicion": "La Liga",
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-05",
       "resultado": "victoria"
     }
   },
@@ -897,12 +897,12 @@ DataService.STATS_DATA = {
         "golesEnContra": 21
       },
       "barcelona": {
-        "partidosJugados": 20,
-        "ganados": 18,
+        "partidosJugados": 21,
+        "ganados": 19,
         "empatados": 0,
         "perdidos": 2,
-        "golesAFavor": 76,
-        "golesEnContra": 24
+        "golesAFavor": 80,
+        "golesEnContra": 25
       }
     },
     "elClasico": {
@@ -1011,8 +1011,8 @@ DataService.STATS_DATA = {
         "barcelona": [
           {
             "nombre": "Raphinha",
-            "goles": 23,
-            "partidos": 18,
+            "goles": 25,
+            "partidos": 19,
             "periodo": "2026-27"
           },
           {
@@ -1024,19 +1024,19 @@ DataService.STATS_DATA = {
           {
             "nombre": "Fermín López",
             "goles": 9,
-            "partidos": 18,
+            "partidos": 19,
+            "periodo": "2026-27"
+          },
+          {
+            "nombre": "Anthony Gordon",
+            "goles": 6,
+            "partidos": 21,
             "periodo": "2026-27"
           },
           {
             "nombre": "Gabriel Jesus",
             "goles": 5,
-            "partidos": 17,
-            "periodo": "2026-27"
-          },
-          {
-            "nombre": "Karim Adeyemi",
-            "goles": 5,
-            "partidos": 20,
+            "partidos": 18,
             "periodo": "2026-27"
           }
         ]
@@ -1083,26 +1083,26 @@ DataService.STATS_DATA = {
           },
           {
             "nombre": "Fermín López",
-            "asistencias": 7,
-            "partidos": 18,
+            "asistencias": 8,
+            "partidos": 19,
             "periodo": "2026-27"
           },
           {
             "nombre": "Anthony Gordon",
             "asistencias": 5,
-            "partidos": 20,
+            "partidos": 21,
             "periodo": "2026-27"
           },
           {
             "nombre": "Dani Olmo",
             "asistencias": 4,
-            "partidos": 12,
+            "partidos": 13,
             "periodo": "2026-27"
           },
           {
-            "nombre": "Pedri",
-            "asistencias": 4,
-            "partidos": 15,
+            "nombre": "Karim Adeyemi",
+            "asistencias": 3,
+            "partidos": 21,
             "periodo": "2026-27"
           }
         ]
@@ -1138,14 +1138,14 @@ DataService.STATS_DATA = {
       },
       "barcelona": {
         "position": 1,
-        "playedGames": 15,
-        "won": 14,
+        "playedGames": 16,
+        "won": 15,
         "draw": 0,
         "lost": 1,
-        "points": 42,
-        "goalsFor": 58,
-        "goalsAgainst": 17,
-        "goalDifference": 41
+        "points": 45,
+        "goalsFor": 62,
+        "goalsAgainst": 18,
+        "goalDifference": 44
       }
     }
   },
@@ -1238,9 +1238,9 @@ DataService.STATS_DATA = {
       "esLocal": false
     },
     "barcelona": {
-      "rival": "Celta",
-      "fecha": "5 de diciembre de 2026",
-      "competicion": "La Liga",
+      "rival": "Man City",
+      "fecha": "8 de diciembre de 2026",
+      "competicion": "Champions League",
       "esLocal": true
     }
   },
