@@ -159,7 +159,7 @@ class DataService {
 DataService.STATS_DATA = {
   "meta": {
     "lastUpdated": "2026-12-06",
-    "lastUpdatedTime": "03:50",
+    "lastUpdatedTime": "23:17",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -383,12 +383,12 @@ DataService.STATS_DATA = {
   },
   "historialGeneral": {
     "realMadrid": {
-      "partidosJugados": 4882,
+      "partidosJugados": 4883,
       "ganados": 2733,
-      "empatados": 912,
+      "empatados": 913,
       "perdidos": 1237,
-      "golesAFavor": 9327,
-      "golesEnContra": 5558
+      "golesAFavor": 9328,
+      "golesEnContra": 5559
     },
     "barcelona": {
       "partidosJugados": 4813,
@@ -837,13 +837,13 @@ DataService.STATS_DATA = {
   },
   "ultimoPartido": {
     "realMadrid": {
-      "rival": "Real Sociedad",
-      "golesLocal": 0,
-      "golesVisitante": 4,
+      "rival": "Athletic",
+      "golesLocal": 1,
+      "golesVisitante": 1,
       "esLocal": false,
       "competicion": "La Liga",
-      "fecha": "2026-12-02",
-      "resultado": "victoria"
+      "fecha": "2026-12-06",
+      "resultado": "empate"
     },
     "barcelona": {
       "rival": "Celta",
@@ -889,12 +889,12 @@ DataService.STATS_DATA = {
     },
     "historialGeneral": {
       "realMadrid": {
-        "partidosJugados": 20,
+        "partidosJugados": 21,
         "ganados": 17,
-        "empatados": 0,
+        "empatados": 1,
         "perdidos": 3,
-        "golesAFavor": 56,
-        "golesEnContra": 21
+        "golesAFavor": 57,
+        "golesEnContra": 22
       },
       "barcelona": {
         "partidosJugados": 21,
@@ -980,31 +980,31 @@ DataService.STATS_DATA = {
           {
             "nombre": "Kylian Mbappé",
             "goles": 20,
-            "partidos": 20,
+            "partidos": 21,
             "periodo": "2026-27"
           },
           {
             "nombre": "Jude Bellingham",
             "goles": 7,
-            "partidos": 19,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
             "nombre": "Arda Guler",
             "goles": 4,
-            "partidos": 15,
+            "partidos": 16,
             "periodo": "2026-27"
           },
           {
             "nombre": "Carlos Espí",
             "goles": 3,
-            "partidos": 15,
+            "partidos": 16,
             "periodo": "2026-27"
           },
           {
             "nombre": "Yan Diomandé",
             "goles": 3,
-            "partidos": 15,
+            "partidos": 16,
             "periodo": "2026-27"
           }
         ],
@@ -1046,31 +1046,31 @@ DataService.STATS_DATA = {
           {
             "nombre": "Arda Guler",
             "asistencias": 6,
-            "partidos": 15,
+            "partidos": 16,
             "periodo": "2026-27"
           },
           {
             "nombre": "Kylian Mbappé",
             "asistencias": 5,
-            "partidos": 20,
+            "partidos": 21,
             "periodo": "2026-27"
           },
           {
             "nombre": "Jude Bellingham",
             "asistencias": 5,
-            "partidos": 19,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
             "nombre": "Yan Diomandé",
             "asistencias": 3,
-            "partidos": 15,
+            "partidos": 16,
             "periodo": "2026-27"
           },
           {
             "nombre": "Vinicius Junior",
             "asistencias": 3,
-            "partidos": 11,
+            "partidos": 12,
             "periodo": "2026-27"
           }
         ],
@@ -1110,9 +1110,9 @@ DataService.STATS_DATA = {
     },
     "formaReciente": {
       "realMadrid": [
+        "E",
         "V",
         "D",
-        "V",
         "V",
         "V"
       ],
@@ -1127,13 +1127,13 @@ DataService.STATS_DATA = {
     "standings": {
       "realMadrid": {
         "position": 2,
-        "playedGames": 15,
+        "playedGames": 16,
         "won": 12,
-        "draw": 0,
+        "draw": 1,
         "lost": 3,
-        "points": 36,
-        "goalsFor": 38,
-        "goalsAgainst": 13,
+        "points": 37,
+        "goalsFor": 39,
+        "goalsAgainst": 14,
         "goalDifference": 25
       },
       "barcelona": {
@@ -1232,9 +1232,9 @@ DataService.STATS_DATA = {
   },
   "proximoPartido": {
     "realMadrid": {
-      "rival": "Athletic",
-      "fecha": "6 de diciembre de 2026",
-      "competicion": "La Liga",
+      "rival": "Arsenal",
+      "fecha": "9 de diciembre de 2026",
+      "competicion": "Champions League",
       "esLocal": false
     },
     "barcelona": {
