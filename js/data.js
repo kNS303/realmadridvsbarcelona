@@ -158,8 +158,8 @@ class DataService {
 // ====== DATOS ESTADÍSTICOS EMBEBIDOS ======
 DataService.STATS_DATA = {
   "meta": {
-    "lastUpdated": "2026-12-08",
-    "lastUpdatedTime": "08:19",
+    "lastUpdated": "2026-12-09",
+    "lastUpdatedTime": "02:12",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -391,12 +391,12 @@ DataService.STATS_DATA = {
       "golesEnContra": 5559
     },
     "barcelona": {
-      "partidosJugados": 4813,
-      "ganados": 2708,
+      "partidosJugados": 4814,
+      "ganados": 2709,
       "empatados": 890,
       "perdidos": 1215,
-      "golesAFavor": 9250,
-      "golesEnContra": 5416
+      "golesAFavor": 9252,
+      "golesEnContra": 5417
     }
   },
   "elClasico": {
@@ -846,12 +846,12 @@ DataService.STATS_DATA = {
       "resultado": "empate"
     },
     "barcelona": {
-      "rival": "Celta",
-      "golesLocal": 4,
+      "rival": "Man City",
+      "golesLocal": 2,
       "golesVisitante": 1,
       "esLocal": true,
-      "competicion": "La Liga",
-      "fecha": "2026-12-05",
+      "competicion": "Champions League",
+      "fecha": "2026-12-08",
       "resultado": "victoria"
     }
   },
@@ -897,12 +897,12 @@ DataService.STATS_DATA = {
         "golesEnContra": 22
       },
       "barcelona": {
-        "partidosJugados": 21,
-        "ganados": 19,
+        "partidosJugados": 22,
+        "ganados": 20,
         "empatados": 0,
         "perdidos": 2,
-        "golesAFavor": 80,
-        "golesEnContra": 25
+        "golesAFavor": 82,
+        "golesEnContra": 26
       }
     },
     "elClasico": {
@@ -1011,8 +1011,8 @@ DataService.STATS_DATA = {
         "barcelona": [
           {
             "nombre": "Raphinha",
-            "goles": 25,
-            "partidos": 19,
+            "goles": 26,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
@@ -1023,20 +1023,20 @@ DataService.STATS_DATA = {
           },
           {
             "nombre": "Fermín López",
-            "goles": 9,
-            "partidos": 19,
+            "goles": 10,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
             "nombre": "Anthony Gordon",
             "goles": 6,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
             "nombre": "Gabriel Jesus",
             "goles": 5,
-            "partidos": 18,
+            "partidos": 19,
             "periodo": "2026-27"
           }
         ]
@@ -1084,13 +1084,13 @@ DataService.STATS_DATA = {
           {
             "nombre": "Fermín López",
             "asistencias": 8,
-            "partidos": 19,
+            "partidos": 20,
             "periodo": "2026-27"
           },
           {
             "nombre": "Anthony Gordon",
             "asistencias": 5,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
@@ -1102,7 +1102,7 @@ DataService.STATS_DATA = {
           {
             "nombre": "Karim Adeyemi",
             "asistencias": 3,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           }
         ]
@@ -1238,10 +1238,10 @@ DataService.STATS_DATA = {
       "esLocal": false
     },
     "barcelona": {
-      "rival": "Man City",
-      "fecha": "8 de diciembre de 2026",
-      "competicion": "Champions League",
-      "esLocal": true
+      "rival": "Málaga",
+      "fecha": "12 de diciembre de 2026",
+      "competicion": "La Liga",
+      "esLocal": false
     }
   },
   "proximoClasico": null
