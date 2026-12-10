@@ -158,8 +158,8 @@ class DataService {
 // ====== DATOS ESTADÍSTICOS EMBEBIDOS ======
 DataService.STATS_DATA = {
   "meta": {
-    "lastUpdated": "2026-12-09",
-    "lastUpdatedTime": "07:13",
+    "lastUpdated": "2026-12-10",
+    "lastUpdatedTime": "06:33",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -383,12 +383,12 @@ DataService.STATS_DATA = {
   },
   "historialGeneral": {
     "realMadrid": {
-      "partidosJugados": 4883,
-      "ganados": 2733,
+      "partidosJugados": 4884,
+      "ganados": 2734,
       "empatados": 913,
       "perdidos": 1237,
-      "golesAFavor": 9328,
-      "golesEnContra": 5559
+      "golesAFavor": 9332,
+      "golesEnContra": 5561
     },
     "barcelona": {
       "partidosJugados": 4814,
@@ -837,13 +837,13 @@ DataService.STATS_DATA = {
   },
   "ultimoPartido": {
     "realMadrid": {
-      "rival": "Athletic",
-      "golesLocal": 1,
-      "golesVisitante": 1,
+      "rival": "Arsenal",
+      "golesLocal": 2,
+      "golesVisitante": 4,
       "esLocal": false,
-      "competicion": "La Liga",
-      "fecha": "2026-12-06",
-      "resultado": "empate"
+      "competicion": "Champions League",
+      "fecha": "2026-12-09",
+      "resultado": "victoria"
     },
     "barcelona": {
       "rival": "Man City",
@@ -889,12 +889,12 @@ DataService.STATS_DATA = {
     },
     "historialGeneral": {
       "realMadrid": {
-        "partidosJugados": 21,
-        "ganados": 17,
+        "partidosJugados": 22,
+        "ganados": 18,
         "empatados": 1,
         "perdidos": 3,
-        "golesAFavor": 57,
-        "golesEnContra": 22
+        "golesAFavor": 61,
+        "golesEnContra": 24
       },
       "barcelona": {
         "partidosJugados": 22,
@@ -979,14 +979,20 @@ DataService.STATS_DATA = {
         "realMadrid": [
           {
             "nombre": "Kylian Mbappé",
-            "goles": 20,
-            "partidos": 21,
+            "goles": 22,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
             "nombre": "Jude Bellingham",
-            "goles": 7,
-            "partidos": 20,
+            "goles": 8,
+            "partidos": 21,
+            "periodo": "2026-27"
+          },
+          {
+            "nombre": "Yan Diomandé",
+            "goles": 5,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
@@ -997,12 +1003,6 @@ DataService.STATS_DATA = {
           },
           {
             "nombre": "Carlos Espí",
-            "goles": 3,
-            "partidos": 16,
-            "periodo": "2026-27"
-          },
-          {
-            "nombre": "Yan Diomandé",
             "goles": 3,
             "partidos": 16,
             "periodo": "2026-27"
@@ -1050,21 +1050,21 @@ DataService.STATS_DATA = {
             "periodo": "2026-27"
           },
           {
+            "nombre": "Yan Diomandé",
+            "asistencias": 6,
+            "partidos": 22,
+            "periodo": "2026-27"
+          },
+          {
             "nombre": "Kylian Mbappé",
             "asistencias": 5,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
             "nombre": "Jude Bellingham",
             "asistencias": 5,
-            "partidos": 20,
-            "periodo": "2026-27"
-          },
-          {
-            "nombre": "Yan Diomandé",
-            "asistencias": 3,
-            "partidos": 16,
+            "partidos": 21,
             "periodo": "2026-27"
           },
           {
@@ -1110,10 +1110,10 @@ DataService.STATS_DATA = {
     },
     "formaReciente": {
       "realMadrid": [
+        "V",
         "E",
         "V",
         "D",
-        "V",
         "V"
       ],
       "barcelona": [
@@ -1232,10 +1232,10 @@ DataService.STATS_DATA = {
   },
   "proximoPartido": {
     "realMadrid": {
-      "rival": "Arsenal",
-      "fecha": "9 de diciembre de 2026",
-      "competicion": "Champions League",
-      "esLocal": false
+      "rival": "Osasuna",
+      "fecha": "13 de diciembre de 2026",
+      "competicion": "La Liga",
+      "esLocal": true
     },
     "barcelona": {
       "rival": "Málaga",
