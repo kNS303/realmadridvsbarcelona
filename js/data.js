@@ -159,7 +159,7 @@ class DataService {
 DataService.STATS_DATA = {
   "meta": {
     "lastUpdated": "2026-12-19",
-    "lastUpdatedTime": "01:56",
+    "lastUpdatedTime": "20:01",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -1012,7 +1012,7 @@ DataService.STATS_DATA = {
           {
             "nombre": "Raphinha",
             "goles": 27,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
@@ -1024,19 +1024,19 @@ DataService.STATS_DATA = {
           {
             "nombre": "Fermín López",
             "goles": 12,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
             "nombre": "Gabriel Jesus",
             "goles": 7,
-            "partidos": 20,
+            "partidos": 21,
             "periodo": "2026-27"
           },
           {
             "nombre": "Karim Adeyemi",
             "goles": 6,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           }
         ]
@@ -1084,25 +1084,25 @@ DataService.STATS_DATA = {
           {
             "nombre": "Fermín López",
             "asistencias": 8,
-            "partidos": 21,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
             "nombre": "Anthony Gordon",
             "asistencias": 5,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Karim Adeyemi",
             "asistencias": 4,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Dani Olmo",
             "asistencias": 4,
-            "partidos": 14,
+            "partidos": 15,
             "periodo": "2026-27"
           }
         ]
