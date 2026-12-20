@@ -159,7 +159,7 @@ class DataService {
 DataService.STATS_DATA = {
   "meta": {
     "lastUpdated": "2026-12-20",
-    "lastUpdatedTime": "01:11",
+    "lastUpdatedTime": "20:08",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -980,31 +980,31 @@ DataService.STATS_DATA = {
           {
             "nombre": "Kylian Mbappé",
             "goles": 23,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Jude Bellingham",
             "goles": 8,
-            "partidos": 22,
+            "partidos": 23,
             "periodo": "2026-27"
           },
           {
             "nombre": "Arda Guler",
             "goles": 5,
-            "partidos": 17,
+            "partidos": 18,
             "periodo": "2026-27"
           },
           {
             "nombre": "Yan Diomandé",
             "goles": 5,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Carlos Espí",
             "goles": 4,
-            "partidos": 17,
+            "partidos": 18,
             "periodo": "2026-27"
           }
         ],
@@ -1046,31 +1046,31 @@ DataService.STATS_DATA = {
           {
             "nombre": "Jude Bellingham",
             "asistencias": 7,
-            "partidos": 22,
+            "partidos": 23,
             "periodo": "2026-27"
           },
           {
             "nombre": "Arda Guler",
             "asistencias": 7,
-            "partidos": 17,
+            "partidos": 18,
             "periodo": "2026-27"
           },
           {
             "nombre": "Yan Diomandé",
             "asistencias": 6,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Kylian Mbappé",
             "asistencias": 5,
-            "partidos": 23,
+            "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Vinicius Junior",
             "asistencias": 3,
-            "partidos": 13,
+            "partidos": 14,
             "periodo": "2026-27"
           }
         ],
