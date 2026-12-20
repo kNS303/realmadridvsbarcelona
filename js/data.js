@@ -158,8 +158,8 @@ class DataService {
 // ====== DATOS ESTADÍSTICOS EMBEBIDOS ======
 DataService.STATS_DATA = {
   "meta": {
-    "lastUpdated": "2026-12-19",
-    "lastUpdatedTime": "20:01",
+    "lastUpdated": "2026-12-20",
+    "lastUpdatedTime": "01:11",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -391,11 +391,11 @@ DataService.STATS_DATA = {
       "golesEnContra": 5561
     },
     "barcelona": {
-      "partidosJugados": 4815,
-      "ganados": 2710,
+      "partidosJugados": 4816,
+      "ganados": 2711,
       "empatados": 890,
       "perdidos": 1215,
-      "golesAFavor": 9258,
+      "golesAFavor": 9261,
       "golesEnContra": 5417
     }
   },
@@ -846,12 +846,12 @@ DataService.STATS_DATA = {
       "resultado": "victoria"
     },
     "barcelona": {
-      "rival": "Málaga",
-      "golesLocal": 0,
-      "golesVisitante": 6,
-      "esLocal": false,
+      "rival": "Real Sociedad",
+      "golesLocal": 3,
+      "golesVisitante": 0,
+      "esLocal": true,
       "competicion": "La Liga",
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-19",
       "resultado": "victoria"
     }
   },
@@ -897,11 +897,11 @@ DataService.STATS_DATA = {
         "golesEnContra": 24
       },
       "barcelona": {
-        "partidosJugados": 23,
-        "ganados": 21,
+        "partidosJugados": 24,
+        "ganados": 22,
         "empatados": 0,
         "perdidos": 2,
-        "golesAFavor": 88,
+        "golesAFavor": 91,
         "golesEnContra": 26
       }
     },
@@ -1011,7 +1011,7 @@ DataService.STATS_DATA = {
         "barcelona": [
           {
             "nombre": "Raphinha",
-            "goles": 27,
+            "goles": 29,
             "partidos": 22,
             "periodo": "2026-27"
           },
@@ -1094,15 +1094,15 @@ DataService.STATS_DATA = {
             "periodo": "2026-27"
           },
           {
-            "nombre": "Karim Adeyemi",
+            "nombre": "Raphinha",
             "asistencias": 4,
-            "partidos": 24,
+            "partidos": 22,
             "periodo": "2026-27"
           },
           {
-            "nombre": "Dani Olmo",
+            "nombre": "Karim Adeyemi",
             "asistencias": 4,
-            "partidos": 15,
+            "partidos": 24,
             "periodo": "2026-27"
           }
         ]
@@ -1138,14 +1138,14 @@ DataService.STATS_DATA = {
       },
       "barcelona": {
         "position": 1,
-        "playedGames": 17,
-        "won": 16,
+        "playedGames": 18,
+        "won": 17,
         "draw": 0,
         "lost": 1,
-        "points": 48,
-        "goalsFor": 68,
+        "points": 51,
+        "goalsFor": 71,
         "goalsAgainst": 18,
-        "goalDifference": 50
+        "goalDifference": 53
       }
     }
   },
@@ -1238,10 +1238,10 @@ DataService.STATS_DATA = {
       "esLocal": false
     },
     "barcelona": {
-      "rival": "Real Sociedad",
-      "fecha": "19 de diciembre de 2026",
+      "rival": "Espanyol",
+      "fecha": "2 de enero de 2027",
       "competicion": "La Liga",
-      "esLocal": true
+      "esLocal": false
     }
   },
   "proximoClasico": null
