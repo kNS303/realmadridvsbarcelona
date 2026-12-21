@@ -158,8 +158,8 @@ class DataService {
 // ====== DATOS ESTADÍSTICOS EMBEBIDOS ======
 DataService.STATS_DATA = {
   "meta": {
-    "lastUpdated": "2026-12-20",
-    "lastUpdatedTime": "20:08",
+    "lastUpdated": "2026-12-21",
+    "lastUpdatedTime": "01:47",
     "fuentes": "Wikipedia, Transfermarkt, BDFutbol, RFEF",
     "nota": "Datos históricos acumulados hasta marzo 2026"
   },
@@ -383,11 +383,11 @@ DataService.STATS_DATA = {
   },
   "historialGeneral": {
     "realMadrid": {
-      "partidosJugados": 4885,
-      "ganados": 2735,
+      "partidosJugados": 4886,
+      "ganados": 2736,
       "empatados": 913,
       "perdidos": 1237,
-      "golesAFavor": 9337,
+      "golesAFavor": 9340,
       "golesEnContra": 5561
     },
     "barcelona": {
@@ -837,12 +837,12 @@ DataService.STATS_DATA = {
   },
   "ultimoPartido": {
     "realMadrid": {
-      "rival": "Osasuna",
-      "golesLocal": 5,
-      "golesVisitante": 0,
-      "esLocal": true,
+      "rival": "Deportivo",
+      "golesLocal": 0,
+      "golesVisitante": 3,
+      "esLocal": false,
       "competicion": "La Liga",
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-20",
       "resultado": "victoria"
     },
     "barcelona": {
@@ -889,11 +889,11 @@ DataService.STATS_DATA = {
     },
     "historialGeneral": {
       "realMadrid": {
-        "partidosJugados": 23,
-        "ganados": 19,
+        "partidosJugados": 24,
+        "ganados": 20,
         "empatados": 1,
         "perdidos": 3,
-        "golesAFavor": 66,
+        "golesAFavor": 69,
         "golesEnContra": 24
       },
       "barcelona": {
@@ -979,13 +979,13 @@ DataService.STATS_DATA = {
         "realMadrid": [
           {
             "nombre": "Kylian Mbappé",
-            "goles": 23,
+            "goles": 25,
             "partidos": 24,
             "periodo": "2026-27"
           },
           {
             "nombre": "Jude Bellingham",
-            "goles": 8,
+            "goles": 9,
             "partidos": 23,
             "periodo": "2026-27"
           },
@@ -1044,26 +1044,26 @@ DataService.STATS_DATA = {
       "asistentes": {
         "realMadrid": [
           {
+            "nombre": "Arda Guler",
+            "asistencias": 8,
+            "partidos": 18,
+            "periodo": "2026-27"
+          },
+          {
             "nombre": "Jude Bellingham",
             "asistencias": 7,
             "partidos": 23,
             "periodo": "2026-27"
           },
           {
-            "nombre": "Arda Guler",
-            "asistencias": 7,
-            "partidos": 18,
-            "periodo": "2026-27"
-          },
-          {
-            "nombre": "Yan Diomandé",
+            "nombre": "Kylian Mbappé",
             "asistencias": 6,
             "partidos": 24,
             "periodo": "2026-27"
           },
           {
-            "nombre": "Kylian Mbappé",
-            "asistencias": 5,
+            "nombre": "Yan Diomandé",
+            "asistencias": 6,
             "partidos": 24,
             "periodo": "2026-27"
           },
@@ -1112,9 +1112,9 @@ DataService.STATS_DATA = {
       "realMadrid": [
         "V",
         "V",
-        "E",
         "V",
-        "D"
+        "E",
+        "V"
       ],
       "barcelona": [
         "V",
@@ -1127,14 +1127,14 @@ DataService.STATS_DATA = {
     "standings": {
       "realMadrid": {
         "position": 2,
-        "playedGames": 17,
-        "won": 13,
+        "playedGames": 18,
+        "won": 14,
         "draw": 1,
         "lost": 3,
-        "points": 40,
-        "goalsFor": 44,
+        "points": 43,
+        "goalsFor": 47,
         "goalsAgainst": 14,
-        "goalDifference": 30
+        "goalDifference": 33
       },
       "barcelona": {
         "position": 1,
@@ -1232,10 +1232,10 @@ DataService.STATS_DATA = {
   },
   "proximoPartido": {
     "realMadrid": {
-      "rival": "Deportivo",
-      "fecha": "20 de diciembre de 2026",
+      "rival": "Getafe",
+      "fecha": "3 de enero de 2027",
       "competicion": "La Liga",
-      "esLocal": false
+      "esLocal": true
     },
     "barcelona": {
       "rival": "Espanyol",
